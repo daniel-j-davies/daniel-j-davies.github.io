@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom">
+  <id>https://danieldavies.co/wip/</id>
+  <title>Works in Progress - Daniel Davies</title>
+  <link href="https://danieldavies.co/wip/feed.xml" rel="self"/>
+  <link href="https://danieldavies.co/wip/"/>
+  <updated>2026-12-28T00:00:00Z</updated>
+  <author><name>Daniel Davies</name></author>
+</feed>

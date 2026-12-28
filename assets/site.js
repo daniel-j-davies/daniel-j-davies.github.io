@@ -10,6 +10,8 @@
     ['resources.html', 'Resources'],
     ['cv.html', 'CV'],
     ['contact.html', 'Contact']
+    // Uncomment once the first note is published (see README):
+    // , ['wip/', 'Works in Progress']
   ];
   // Pages that live "under" a menu item keep that item highlighted.
   var PARENT = {
@@ -18,19 +20,24 @@
     'academic-writing.html': 'resources.html'
   };
 
-  var page = location.pathname.split('/').pop() || 'index.html';
-  if (page.indexOf('.') === -1) page += '.html';
+  // Links are written relative to the site root, so the same menu works
+  // from subfolders such as /wip/.
+  var base = document.currentScript.src.replace(/assets\/site\.js(\?.*)?$/, '');
+  var rel = location.href.slice(base.length).replace(/[?#].*$/, '');
+  var page = rel === '' ? 'index.html' : rel;
+  if (page.indexOf('/') === -1 && page.indexOf('.') === -1) page += '.html';
+  if (page.indexOf('wip/') === 0) page = 'wip/';
   var current = PARENT[page] || page;
 
   var links = PAGES.map(function (p) {
     var on = p[0] === current;
-    return '<li><a href="' + p[0] + '"' + (on ? ' class="active" aria-current="page"' : '') + '>' + p[1] + '</a></li>';
+    return '<li><a href="' + base + p[0] + '"' + (on ? ' class="active" aria-current="page"' : '') + '>' + p[1] + '</a></li>';
   }).join('');
 
   var header =
     '<a class="skip-link" href="#main">Skip to content</a>' +
     '<header class="nav-container"><div class="nav-content">' +
-    '<a href="index.html" class="nav-brand">Daniel Davies</a>' +
+    '<a href="' + base + 'index.html" class="nav-brand">Daniel Davies</a>' +
     '<nav aria-label="Main"><ul class="nav-links" id="navLinks">' + links + '</ul></nav>' +
     '<button class="mobile-menu-button" id="mobileMenuButton" type="button" aria-controls="navLinks" aria-expanded="false" aria-label="Open navigation menu">☰</button>' +
     '</div></header>';

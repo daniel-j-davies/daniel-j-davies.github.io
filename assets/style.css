@@ -822,3 +822,49 @@ body {
 .toc { list-style: decimal; padding-left: 1.5rem; color: var(--slate-700); }
 .toc li { padding: .25rem 0; }
 @media (max-width: 768px) { .book-hero { grid-template-columns: 1fr; gap: 1.5rem; } .book-cover { max-width: 260px; } .book-main-title { font-size: 2.1rem; } }
+
+/* Works in Progress (generated from notes/ by tools/build_notes.py) */
+.container.note { max-width: 760px; }
+.note-crumb { margin-bottom: 1.5rem; font-size: .9rem; }
+.note-crumb a, .note-feed a { color: var(--primary-blue); }
+.note-header { margin-bottom: 2rem; }
+.note-meta { display: flex; flex-wrap: wrap; align-items: center; gap: .5rem 1.25rem; color: var(--slate-600); font-size: .9rem; }
+.note-tag { background: var(--slate-100); color: var(--slate-700); border-radius: .25rem; padding: .1rem .5rem; font-size: .8rem; }
+.status-seedling { background-color: var(--amber-100); color: var(--amber-800); }
+.status-budding { background-color: var(--blue-100); color: var(--blue-800); }
+.status-evergreen { background-color: var(--green-100); color: var(--green-800); }
+.note-body { line-height: 1.75; color: var(--slate-700); }
+.note-body > * + * { margin-top: 1.1rem; }
+.note-body h2, .note-body h3, .note-body h4 { color: var(--slate-900); line-height: 1.3; margin-top: 2rem; }
+.note-body h2 { font-size: 1.6rem; }
+.note-body h3 { font-size: 1.25rem; }
+.note-body ul, .note-body ol { padding-left: 1.5rem; }
+.note-body li + li { margin-top: .35rem; }
+.note-body blockquote { border-left: 3px solid var(--slate-200); padding-left: 1rem; color: var(--slate-600); }
+.note-body code { background: var(--slate-100); padding: .1rem .35rem; border-radius: .25rem; font-size: .9em; }
+.note-body pre { background: var(--slate-50); border: 1px solid var(--slate-200); border-radius: .5rem; padding: 1rem; overflow-x: auto; }
+.note-body pre code { background: none; padding: 0; }
+.note-body table { border-collapse: collapse; width: 100%; display: block; overflow-x: auto; }
+.note-body th, .note-body td { border: 1px solid var(--slate-200); padding: .5rem .75rem; text-align: left; }
+.note-body img { max-width: 100%; height: auto; }
+.note-body a, .note-backlinks a, .note-cite a, .wip-title { color: var(--primary-blue); }
+.note-body a.wikilink { text-decoration: underline; text-decoration-style: dotted; text-underline-offset: 3px; }
+.wikilink-unpublished { color: var(--slate-600); }
+.note-body .footnote { font-size: .9rem; color: var(--slate-600); margin-top: 2.5rem; }
+.note-body .footnote hr { border: 0; border-top: 1px solid var(--slate-200); margin-bottom: 1rem; }
+.callout { border-left: 4px solid var(--primary-blue); background: var(--slate-50); border-radius: 0 .5rem .5rem 0; padding: 1rem 1.25rem; }
+.callout-title { font-weight: 600; color: var(--slate-900); margin-bottom: .35rem; }
+.callout-warning, .callout-caution { border-left-color: #d97706; }
+.callout-tip, .callout-success { border-left-color: #16a34a; }
+.note-backlinks, .note-cite { margin-top: 3rem; padding-top: 1.5rem; border-top: 1px solid var(--slate-200); }
+.note-backlinks h2, .note-cite h2 { font-size: 1.1rem; color: var(--slate-900); margin-bottom: .75rem; }
+.note-backlinks ul { list-style: none; }
+.note-backlinks li + li { margin-top: .35rem; }
+.note-cite p + p { margin-top: .5rem; }
+.note-cite-text { font-size: .95rem; word-break: break-word; }
+.wip-list { list-style: none; }
+.wip-item { padding: 1rem 0; border-bottom: 1px solid var(--slate-100); }
+.wip-title { font-size: 1.15rem; font-weight: 600; margin-right: .5rem; }
+.wip-summary { margin-top: .35rem; color: var(--slate-700); }
+.wip-meta { margin-top: .35rem; font-size: .85rem; color: var(--slate-600); display: flex; flex-wrap: wrap; gap: .5rem; align-items: center; }
+.wip-empty, .note-feed { color: var(--slate-600); margin-top: 2rem; }
